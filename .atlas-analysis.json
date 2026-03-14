@@ -1,0 +1,227 @@
+{
+  "projectType": "saas",
+  "projectName": "Opik",
+  "projectDescription": "Open-source AI observability, evaluation, and optimization platform for LLM applications, RAG systems, and agentic workflows.",
+  "theme": "palm",
+  "primaryColor": "#fcd10f",
+  "lightColor": "#faf3e6",
+  "darkColor": "#d53c3e",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/tracing",
+              "features/evaluation",
+              "features/monitoring",
+              "features/optimization",
+              "features/guardrails"
+            ]
+          },
+          {
+            "group": "Tracing & Observability",
+            "pages": [
+              "tracing/overview",
+              "tracing/logging-traces",
+              "tracing/annotation",
+              "tracing/prompt-playground"
+            ]
+          },
+          {
+            "group": "Evaluation & Testing",
+            "pages": [
+              "evaluation/overview",
+              "evaluation/datasets",
+              "evaluation/experiments",
+              "evaluation/llm-as-judge",
+              "evaluation/pytest-integration"
+            ]
+          },
+          {
+            "group": "Production Monitoring",
+            "pages": [
+              "production/overview",
+              "production/dashboards",
+              "production/rules",
+              "production/feedback-scores"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/langchain",
+              "integrations/openai",
+              "integrations/llama-index",
+              "integrations/anthropic",
+              "integrations/bedrock",
+              "integrations/other-frameworks"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/cloud",
+              "deployment/docker",
+              "deployment/kubernetes",
+              "deployment/configuration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Python SDK",
+        "groups": [
+          {
+            "group": "SDK Guides",
+            "pages": [
+              "sdk/python/overview",
+              "sdk/python/installation",
+              "sdk/python/configuration",
+              "sdk/python/basic-usage"
+            ]
+          },
+          {
+            "group": "Tracing",
+            "pages": [
+              "sdk/python/tracing/track-decorator",
+              "sdk/python/tracing/traces-spans",
+              "sdk/python/tracing/context-managers"
+            ]
+          },
+          {
+            "group": "Evaluation",
+            "pages": [
+              "sdk/python/evaluation/evaluate",
+              "sdk/python/evaluation/metrics",
+              "sdk/python/evaluation/custom-metrics"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "sdk/python/api/client",
+              "sdk/python/api/decorators",
+              "sdk/python/api/metrics",
+              "sdk/python/api/datasets"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "TypeScript SDK",
+        "groups": [
+          {
+            "group": "SDK Guides",
+            "pages": [
+              "sdk/typescript/overview",
+              "sdk/typescript/installation",
+              "sdk/typescript/configuration",
+              "sdk/typescript/basic-usage"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "sdk/typescript/api/client",
+              "sdk/typescript/api/tracing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Traces",
+            "pages": [
+              "api/traces/create",
+              "api/traces/list",
+              "api/traces/get",
+              "api/traces/update"
+            ]
+          },
+          {
+            "group": "Spans",
+            "pages": [
+              "api/spans/create",
+              "api/spans/list",
+              "api/spans/get"
+            ]
+          },
+          {
+            "group": "Datasets",
+            "pages": [
+              "api/datasets/create",
+              "api/datasets/list",
+              "api/datasets/get",
+              "api/datasets/items"
+            ]
+          },
+          {
+            "group": "Experiments",
+            "pages": [
+              "api/experiments/create",
+              "api/experiments/list",
+              "api/experiments/get"
+            ]
+          },
+          {
+            "group": "Feedback Scores",
+            "pages": [
+              "api/feedback/create",
+              "api/feedback/list"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Comprehensive LLM tracing with detailed context tracking",
+    "Advanced evaluation with LLM-as-a-judge metrics",
+    "Production-ready monitoring dashboards",
+    "Extensive framework integrations (LangChain, OpenAI, LlamaIndex, etc.)",
+    "Automated prompt and agent optimization",
+    "Dataset and experiment management",
+    "Online evaluation rules for production",
+    "Self-hosted and cloud deployment options",
+    "Guardrails for responsible AI",
+    "Multi-language SDK support (Python, TypeScript)"
+  ],
+  "publicApiSurface": [
+    "opik.track() - Decorator for tracing function calls",
+    "opik.Opik() - Main client for API interactions",
+    "opik.configure() - SDK configuration",
+    "opik.evaluate() - Run evaluations on datasets",
+    "opik.Dataset - Dataset management",
+    "opik.Trace - Trace object for logging",
+    "opik.Span - Span object for nested operations",
+    "opik.evaluation.metrics.Hallucination - LLM-as-judge hallucination detection",
+    "opik.evaluation.metrics.AnswerRelevance - RAG answer relevance metric",
+    "opik.evaluation.metrics.ContextPrecision - RAG context precision metric",
+    "opik.evaluation.metrics.Moderation - Content moderation metric",
+    "POST /api/v1/private/traces - Create trace via REST API",
+    "POST /api/v1/private/spans - Create span via REST API",
+    "POST /api/v1/private/datasets - Create dataset via REST API",
+    "POST /api/v1/private/experiments - Create experiment via REST API"
+  ]
+}
